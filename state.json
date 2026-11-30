@@ -3,7 +3,7 @@
     "matched_url": "https://www.fressnapf.de/p/royal-canin-instinctive-adult-in-sosse-12x85-g-1099135",
     "matched_name": "ROYAL CANIN Instinctive Adult in Soße 12x85 g",
     "last_price": 12.39,
-    "last_checked": "2026-11-30T00:02:45.711754+00:00",
+    "last_checked": "2026-11-30T07:49:05.288777+00:00",
     "baseline_price": 15.49,
     "multipacks": {
       "https://www.fressnapf.de/p/royal-canin-instinctive-7-12x85-g-1101464": {
@@ -25,7 +25,7 @@
   },
   "royal-canin-instinctive-in-so-e|12x85g|zooplus": {
     "last_price": 15.49,
-    "last_checked": "2026-11-29T23:53:54.913062+00:00",
+    "last_checked": "2026-11-30T07:37:28.762226+00:00",
     "baseline_price": 15.49,
     "multipacks": {
       "https://www.zooplus.de/shop/katzen/katzenfutter_dose/royal_canin_katzenfutter/royal_canin_mature/113466?activeVariant=113466.11": {
@@ -79,14 +79,14 @@
     "matched_url": "https://www.zooroyal.de/p/royal-canin-instinctive-katzenfutter-nass-in-sosse-12x85g/1000076857/",
     "matched_name": "ROYAL CANIN INSTINCTIVE Katzenfutter nass in Soße - 12x85g",
     "last_price": 15.59,
-    "last_checked": "2026-11-29T23:54:21.190231+00:00",
+    "last_checked": "2026-11-30T07:37:58.876715+00:00",
     "baseline_price": 76.8,
     "baseline_unit_price": 6.3999999999999995
   },
   "feringa-classic-meat-men|12x400g|fressnapf": {},
   "feringa-classic-meat-men|12x400g|zooplus": {
     "last_price": 24.98,
-    "last_checked": "2026-11-29T23:54:54.667781+00:00",
+    "last_checked": "2026-11-30T07:38:44.395302+00:00",
     "baseline_price": 21.96,
     "multipacks": {
       "https://www.zooplus.de/shop/katzen/katzenfutter_dose/feringa/feringa_duo_fleischmenues/1232912?activeVariant=1232912.9": {
@@ -297,7 +297,7 @@
   "feringa-classic-meat-men|12x400g|zooroyal": {},
   "feringa-classic-meat-men|24x400g|fressnapf": {},
   "feringa-classic-meat-men|24x400g|zooplus": {
-    "last_checked": "2026-11-29T23:55:52.635876+00:00",
+    "last_checked": "2026-11-30T07:40:01.663407+00:00",
     "alternatives": {
       "https://www.zooplus.de/shop/katzen/katzenfutter_dose/feringa/saison_menu/1408319?activeVariant=1408319.1": {
         "baseline_price": 49.96,
@@ -514,7 +514,7 @@
       }
     },
     "last_price": 16.49,
-    "last_checked": "2026-11-29T23:58:41.527208+00:00",
+    "last_checked": "2026-11-30T07:43:45.816134+00:00",
     "baseline_price": 15.99,
     "baseline_unit_price": 1.3325,
     "matched_url": "https://www.fressnapf.de/p/royal-canin-instinctive-7-12x85-g-1101464/",
@@ -523,7 +523,7 @@
   },
   "royal-canin-instinctive-7-in-so-e|12x85g|zooplus": {
     "last_price": 16.49,
-    "last_checked": "2026-11-29T23:59:02.075140+00:00",
+    "last_checked": "2026-11-30T07:44:20.895732+00:00",
     "baseline_price": 15.29,
     "multipacks": {
       "https://www.zooplus.de/shop/katzen/katzenfutter_dose/royal_canin_katzenfutter/royal_canin_mature/113466?activeVariant=113466.11": {
@@ -579,14 +579,14 @@
     "matched_url": "https://www.zooroyal.de/p/royal-canin-instinctive-7-nassfutter-in-sosse-fuer-aeltere-katzen-12x85g/1000076863/",
     "matched_name": "ROYAL CANIN INSTINCTIVE 7+ Nassfutter in Soße für ältere Katzen - 12x85g",
     "last_price": 16.39,
-    "last_checked": "2026-11-29T23:59:53.831057+00:00",
+    "last_checked": "2026-11-30T07:45:19.030186+00:00",
     "baseline_price": 15.69,
     "baseline_unit_price": 1.3075,
     "last_alert_price": 14.99
   },
   "cosma-asia-in-jelly|12x400g|fressnapf": {},
   "cosma-asia-in-jelly|12x400g|zooplus": {
-    "last_checked": "2026-11-30T00:01:27.496382+00:00",
+    "last_checked": "2026-11-30T07:47:34.274287+00:00",
     "multipacks": {
       "https://www.zooplus.de/shop/katzen/katzenfutter_dose/cosma/cosma_thai/303001?activeVariant=303001.23": {
         "baseline_price": 16.99,
@@ -667,10 +667,10 @@
   },
   "cosma-asia-in-jelly|12x400g|zooroyal": {},
   "premiere-meati-nassfutter-hund|6x800g|fressnapf": {
-    "matched_url": "https://www.fressnapf.de/p/premiere-meati-nassfutter-hund-adult-kalb-6x800-g-1210277",
-    "matched_name": "PREMIERE Meati Nassfutter Hund, Adult, Kalb 6x800 g",
+    "matched_url": "https://www.fressnapf.de/p/premiere-meati-nassfutter-hund-adult-lamm-6x800-g-1210278",
+    "matched_name": "PREMIERE Meati Nassfutter Hund, Adult, Lamm 6x800 g",
     "last_price": 14.85,
-    "last_checked": "2026-11-30T00:01:55.634689+00:00",
+    "last_checked": "2026-11-30T07:48:06.116812+00:00",
     "baseline_price": 12.48,
     "last_alert_price": 11.34
   },
@@ -684,7 +684,7 @@
     "matched_url": "https://www.fressnapf.de/p/premiere-excellent-xl-klumpstreu-katze-12-kg-1237777",
     "matched_name": "PREMIERE Excellent XL Klumpstreu Katze 12 kg",
     "last_price": 14.99,
-    "last_checked": "2026-11-30T00:02:15.506680+00:00",
+    "last_checked": "2026-11-30T07:48:28.687809+00:00",
     "baseline_price": 14.99,
     "last_alert_price": 13.49
   },
@@ -692,7 +692,7 @@
   "premiere-excellent-klumpstreu-katze-12-kg|12kg|zooroyal": {},
   "premiere-carbon-control-multi-cat-klumpstreu-katze-12-l|12l|fressnapf": {
     "last_price": 16.99,
-    "last_checked": "2026-11-30T00:02:31.832671+00:00",
+    "last_checked": "2026-11-30T07:48:48.539379+00:00",
     "baseline_price": 17.59,
     "matched_url": "https://www.fressnapf.de/p/premiere-carbon-control-multi-cat-klumpstreu-katze-12-l-1227765",
     "matched_name": "PREMIERE Carbon Control Multi-Cat Klumpstreu Katze 12 l"
@@ -702,7 +702,7 @@
   "feringa-classic-meat-men|6x400g|fressnapf": {},
   "feringa-classic-meat-men|6x400g|zooplus": {
     "last_price": 12.49,
-    "last_checked": "2026-11-29T23:56:54.544017+00:00",
+    "last_checked": "2026-11-30T07:41:21.956835+00:00",
     "baseline_price": 12.49,
     "baseline_unit_price": 1.8733333333333333,
     "alternatives": {
@@ -909,14 +909,14 @@
     "matched_url": "https://www.fressnapf.de/p/royal-canin-nassfutter-katze-senior-ageing-11-sauce-12x85-g-2288289",
     "matched_name": "ROYAL CANIN Nassfutter Katze, Senior Ageing 11+, Sauce 12x85 g",
     "last_price": 13.19,
-    "last_checked": "2026-11-30T00:02:45.711754+00:00",
+    "last_checked": "2026-11-30T07:49:05.288777+00:00",
     "baseline_price": 14.4,
     "baseline_unit_price": 1.2,
     "last_alert_price": 13.19
   },
   "royal-canin-ageing-11-in-so-e|12x85g|zooplus": {
     "last_price": 17.69,
-    "last_checked": "2026-11-29T23:57:37.426639+00:00",
+    "last_checked": "2026-11-30T07:42:17.486256+00:00",
     "baseline_price": 16.49,
     "last_alert_price": 14.02,
     "multipacks": {
@@ -935,7 +935,7 @@
   "royal-canin-ageing-15-in-so-e|12x85g|fressnapf": {},
   "royal-canin-ageing-15-in-so-e|12x85g|zooplus": {
     "last_price": 17.19,
-    "last_checked": "2026-11-28T17:33:04.181904+00:00",
+    "last_checked": "2026-11-30T07:43:09.712442+00:00",
     "baseline_price": 16.49,
     "last_alert_price": 14.02,
     "multipacks": {
@@ -947,14 +947,16 @@
         "last_price": 34.38,
         "last_alert_unit_price": 1.2075
       }
-    }
+    },
+    "matched_url": "https://www.zooplus.de/shop/katzen/katzenfutter_dose/royal_canin_katzenfutter/royal_canin_mature/2423844?activeVariant=2423844.0",
+    "matched_name": "Royal Canin Ageing 15+ in Soße 12 x 85 g"
   },
   "royal-canin-ageing-15-in-so-e|12x85g|zooroyal": {},
   "animonda-integra-protect-adult-sensitive|6x100g|fressnapf": {
-    "matched_url": "https://www.fressnapf.de/p/animonda-integra-protect-nassfutter-katze-adult-sensitive-6x100g-huhn-pur-1338369",
-    "matched_name": "animonda Integra Protect Nassfutter Katze, Adult, Sensitive 6x100g Huhn pur",
+    "matched_url": "https://www.fressnapf.de/p/animonda-integra-protect-nassfutter-katze-adult-sensitive-6x100g-pute-und-kartoffel-1338370",
+    "matched_name": "animonda Integra Protect Nassfutter Katze, Adult, Sensitive 6x100g Pute und Kartoffel",
     "last_price": 7.79,
-    "last_checked": "2026-11-29T23:59:55.736584+00:00",
+    "last_checked": "2026-11-30T07:45:21.116222+00:00",
     "baseline_price": 7.79,
     "baseline_unit_price": 1.2983333333333333,
     "multipacks": {
@@ -1010,7 +1012,7 @@
   },
   "animonda-integra-protect-adult-sensitive|6x100g|zooplus": {
     "last_price": 7.74,
-    "last_checked": "2026-11-29T17:41:16.094225+00:00",
+    "last_checked": "2026-11-30T07:45:35.967472+00:00",
     "baseline_price": 7.79,
     "baseline_unit_price": 1.2983333333333333,
     "multipacks": {
@@ -1070,7 +1072,9 @@
         "last_price": 28.99
       }
     },
-    "last_alert_price": 6.54
+    "last_alert_price": 6.54,
+    "matched_url": "https://www.zooplus.de/shop/katzen/katzenfutter_dose/integra/sensitive/592421?activeVariant=592421.4",
+    "matched_name": "animonda Integra Protect Adult Sensitive Schale 6 x 100 g Huhn Pur"
   },
   "animonda-integra-protect-adult-sensitive|6x100g|zooroyal": {},
   "animonda-integra-protect-adult-sensitive|24x100g|fressnapf": {
@@ -1142,7 +1146,7 @@
   },
   "animonda-integra-protect-adult-sensitive|24x100g|zooplus": {
     "last_price": 30.76,
-    "last_checked": "2026-11-29T17:41:36.618958+00:00",
+    "last_checked": "2026-11-30T07:46:03.922681+00:00",
     "baseline_price": 29.49,
     "baseline_unit_price": 1.22875,
     "multipacks": {
@@ -1189,14 +1193,16 @@
         "last_price": 28.99
       }
     },
-    "last_alert_price": 25.07
+    "last_alert_price": 25.07,
+    "matched_url": "https://www.zooplus.de/shop/katzen/katzenfutter_dose/integra/sensitive/593144?activeVariant=593144.5",
+    "matched_name": "Sparpaket animonda Integra Protect Adult Sensitive 24 x 100 g Schale Huhn Pur"
   },
   "animonda-integra-protect-adult-sensitive|24x100g|zooroyal": {},
   "animonda-integra-protect-adult-sensitive|24x85g|fressnapf": {
     "matched_url": "https://www.fressnapf.de/p/animonda-integra-protect-nassfutter-katze-adult-sensitive-pute-24x85-g-1808860",
     "matched_name": "animonda Integra Protect Nassfutter Katze, Adult, Sensitive Pute 24x85 g",
     "last_price": 18.79,
-    "last_checked": "2026-11-30T00:00:25.715576+00:00",
+    "last_checked": "2026-11-30T07:46:19.131884+00:00",
     "baseline_price": 18.79,
     "baseline_unit_price": 0.7829166666666666,
     "multipacks": {
@@ -1218,7 +1224,7 @@
   },
   "animonda-integra-protect-adult-sensitive|24x85g|zooplus": {
     "last_price": 18.96,
-    "last_checked": "2026-11-30T00:00:32.645259+00:00",
+    "last_checked": "2026-11-30T07:46:27.887900+00:00",
     "baseline_price": 18.79,
     "baseline_unit_price": 0.7829166666666666,
     "multipacks": {
@@ -1260,7 +1266,7 @@
     "last_price": 18.79,
     "baseline": 18.79,
     "baseline_unit": "18.79/24",
-    "last_checked": "2026-11-30T00:00:44.472877+00:00",
+    "last_checked": "2026-11-30T07:46:41.855998+00:00",
     "baseline_price": 18.79,
     "baseline_unit_price": 0.7829166666666666
   },
@@ -1269,7 +1275,7 @@
     "last_price": 6.29,
     "baseline": 6.29,
     "baseline_unit": "6.29/8",
-    "last_checked": "2026-11-30T00:00:49.126697+00:00",
+    "last_checked": "2026-11-30T07:46:47.324185+00:00",
     "matched_name": "animonda Integra Protect Nassfutter Katze, Adult, Sensitive Pute 8x85 g",
     "baseline_price": 6.29,
     "baseline_unit_price": 0.78625
